@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wassup - Skincare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">WASSUP</a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li class="mobile-only"><a href="login.html" class="btn-mobile-signin">Sign In</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="login.html" class="btn-signin desktop-only">Sign In</a>
+
+                <div class="cart-wrapper" id="cart-btn">
+                    <div class="cart-icon-container">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="bag-icon">
+                            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4H6z"></path>
+                            <path d="M3 6h18M16 10a4 4 0 01-8 0"></path>
+                        </svg>
+                        <span id="cart-count">0</span>
+                    </div>
+                </div>
+
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+    <!-- Main Content -->
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-wrapper">
+
+                <div class="hero-content">
+
+                    <h1 class="hero-title">
+                        Tea Tree <br>
+                        Leaf Facial <br>
+                        <span class="highlight">Exfoliant</span>
+                    </h1>
+                    <p class="hero-desc">
+                        The Mediterranean Orchestra Beginner (MOBO) is one of our top recommendations
+                        for beginners on a budget. It is well crafted from aged hardwoods.
+                    </p>
+                    <div class="hero-btns">
+                        <button class="btn-explore">EXPLORE NOW</button>
+                        <button class="btn-video">
+                            <span class="play-icon">▶</span> How To Buy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-img-container">
+                    <div class="img-bg-circle"></div>
+                    <img src="hairoil.png" alt="Tea Tree Bottle" class="hero-img">
+                    <div class="offer-badge">
+                        40% <br> <span>OFF</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- stats bar -->
+    <div class="stats-container">
+        <div class="stats-wrapper">
+
+            <div class="stat-item">
+                <h2 class="stat-number">50+</h2>
+                <p class="stat-text">Organic Products</p>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="stat-item">
+                <h2 class="stat-number">100+</h2>
+                <p class="stat-text">International Franchises</p>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="stat-item">
+                <h2 class="stat-number">1 Million+</h2>
+                <p class="stat-text">Sales through-out the World</p>
+            </div>
+
+        </div>
+    </div>
+
+<!-- headd -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="products-section">
+  <div class="container">
+    
+    <div class="section-header">
+      <span class="sub-heading">Skin & Hair Care</span>
+      <h2 class="main-heading">Our Best Sellers</h2>
+      <div class="heading-line"></div>
+    </div>
+
+    <div class="products-grid" id="product-grid-container"></div>
+    
+    </div>
+</section>
+
+
+
+
+  <section class="products-section">
+    <div class="container">
+        <div class="products-grid" id="product-grid-container"></div>
+    </div>
+</section>
+
+<div id="product-panel" class="side-panel">
+    <div id="panel-content"></div>
+</div>
+<div id="overlay" onclick="closePanel()"></div>
+
+<div id="cart-panel" class="side-panel">
+    <div class="panel-header">
+        <p style="font-size: 11px; letter-spacing: 2px; text-transform: uppercase; font-weight:600;">Your Shopping Bag</p>
+        <button onclick="toggleCart()" class="close-btn">&times;</button>
+    </div>
+    
+    <div id="cart-items-container">
+        </div>
+
+    <div class="cart-footer">
+        <div class="total-row">
+            <span>Total:</span>
+            <span id="cart-total-price">$0.00</span>
+        </div>
+        <button class="btn-checkout" onclick="alert('Proceeding to Checkout...')">Checkout Now</button>
+    </div>
+</div>
+
+
+
+<section class="testimonials-section">
+    <div class="container">
+        <h2 class="section-title">Testimonials</h2>
+        <p class="section-subtitle">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores.</p>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus."</p>
+                <div class="user-info">
+                    <img src="https://i.pravatar.cc/150?img=1" alt="User">
+                    <div>
+                        <h4>Serhiy Hipskyy</h4>
+                        <span>CEO Universal</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus."</p>
+                <div class="user-info">
+                    <img src="https://i.pravatar.cc/150?img=2" alt="User">
+                    <div>
+                        <h4>Justus Menke</h4>
+                        <span>CEO Eronaman</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus."</p>
+                <div class="user-info">
+                    <img src="https://i.pravatar.cc/150?img=3" alt="User">
+                    <div>
+                        <h4>Britain Eriksen</h4>
+                        <span>CEO Universal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="newsletter-box">
+            <div class="newsletter-text">
+                <h3>Subscribe Newsletter</h3>
+                <p>Financial transactions remotely using a mobile</p>
+            </div>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email..">
+                <button>GET STARTED</button>
+            </div>
+        </div>
+
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2 class="footer-logo"> Wassup</h2>
+                <p>Mean if he they been no hold mr. Is at much do made took held help. Latter person am secure of estate genius at.</p>
+                <div class="social-links">
+                    <span>f</span> <span>t</span> <span>in</span>
+                </div>
+            </div>
+            
+            <div class="footer-links-grid">
+                <div class="link-col">
+                    <h4>Features</h4>
+                    <a href="#">Pricing</a>
+                    <a href="#">Login</a>
+                    <a href="#">Signup</a>
+                </div>
+                <div class="link-col">
+                    <h4>Terms of Use</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Legal Notice</a>
+                </div>
+                <div class="link-col">
+                    <h4>Feedback</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Legal Notice</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Made by <strong>Maira</strong> | mairameer653@gmail.com | +923701050060</p>
+            <p>© 2025 All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <!-- js script -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
